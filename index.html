@@ -1,13 +1,178 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ro">
+
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="app.js">
-    <title>???</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Horizon Travel</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
 </head>
+
 <body>
-    
+
+    <nav id="header" class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html"><i class="bi bi-airplane-fill text-info"></i> Horizon
+                Travel</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#meniu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="meniu">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Acasă</a></li>
+                    <li class="nav-item"><a class="nav-link" href="destinatii.html">Destinații</a></li>
+                    <li class="nav-item"><a class="nav-link" href="oferte.html">Oferte</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item ms-lg-3"><a class="btn btn-warning" href="tel:+37368000111"><i
+                                class="bi bi-telephone-fill"></i> +373 68 000 111</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section id="hero" class="text-white d-flex align-items-center">
+        <div class="container py-5">
+            <p class="text-warning fw-bold">DESCOPERĂ. EXPLOREAZĂ. TRĂIEȘTE.</p>
+            <h1 class="display-1 fw-bold">Lumea te așteaptă.<br><span class="text-warning">Pornește acum.</span></h1>
+            <p class="fs-5 col-lg-6 my-4">Vacanțe create pentru tine, cu grijă pentru fiecare detaliu și amintiri care
+                durează o viață.</p>
+            <a href="oferte.html" class="btn btn-warning btn-lg me-2">Vezi ofertele</a>
+            <a href="destinatii.html" class="btn btn-outline-light btn-lg">Explorează destinații</a>
+        </div>
+    </section>
+
+    <section id="avantaje" class="py-5">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-md-4">
+                    <i class="bi bi-tags fs-1 text-primary"></i>
+                    <h5 class="fw-bold">Prețuri corecte</h5>
+                    <p class="text-muted">Oferte transparente, fără costuri ascunse.</p>
+                </div>
+                <div class="col-md-4">
+                    <i class="bi bi-geo-alt fs-1 text-primary"></i>
+                    <h5 class="fw-bold">Experți locali</h5>
+                    <p class="text-muted">Recomandări autentice, testate de echipa noastră.</p>
+                </div>
+                <div class="col-md-4">
+                    <i class="bi bi-headset fs-1 text-primary"></i>
+                    <h5 class="fw-bold">Alături de tine</h5>
+                    <p class="text-muted">Asistență reală, înainte și în timpul vacanței.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="destinatii" class="bg-light py-5">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-end mb-4">
+                <h2 class="display-5 fw-bold">Destinații populare</h2>
+                <a href="destinatii.html" class="text-decoration-none">Vezi toate destinațiile</a>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 shadow-sm">
+                        <img src="images/antalya.jpg" class="card-img-top" alt="Antalya">
+                        <div class="card-body">
+                            <span class="badge bg-warning text-dark">POPULAR</span>
+                            <p class="text-primary fw-bold mt-2 mb-0">TURCIA</p>
+                            <h4 class="card-title fw-bold">Antalya</h4>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="text-muted"><i class="bi bi-moon-stars"></i> 7 nopți</span>
+                                <span class="fs-4 fw-bold text-primary">€450</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 shadow-sm">
+                        <img src="images/santorini.jpg" class="card-img-top" alt="Santorini">
+                        <div class="card-body">
+                            <span class="badge bg-warning text-dark">RECOMANDAT</span>
+                            <p class="text-primary fw-bold mt-2 mb-0">GRECIA</p>
+                            <h4 class="card-title fw-bold">Santorini</h4>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="text-muted"><i class="bi bi-moon-stars"></i> 6 nopți</span>
+                                <span class="fs-4 fw-bold text-primary">€520</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 shadow-sm">
+                        <img src="images/amalfi.jpg" class="card-img-top" alt="Coasta Amalfi">
+                        <div class="card-body">
+                            <p class="text-primary fw-bold mt-2 mb-0">ITALIA</p>
+                            <h4 class="card-title fw-bold">Coasta Amalfi</h4>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="text-muted"><i class="bi bi-moon-stars"></i> 5 nopți</span>
+                                <span class="fs-4 fw-bold text-primary">€600</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="despre" class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6">
+                    <img src="images/santorini.jpg" class="img-fluid rounded" alt="Santorini">
+                </div>
+                <div class="col-lg-6">
+                    <p class="text-warning fw-bold">DE CE HORIZON TRAVEL</p>
+                    <h2 class="display-5 fw-bold">Nu vindem doar vacanțe.<br>Creăm povești.</h2>
+                    <p class="my-4">De peste 12 ani transformăm planurile de călătorie în experiențe fără griji.
+                        Cunoaștem locurile, partenerii și micile detalii care fac diferența.</p>
+                    <a href="contact.html" class="btn btn-outline-light">Vorbește cu un consultant</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="footer" class="bg-dark text-white-50 pt-5 pb-3 border-top border-secondary">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6">
+                    <h5 class="text-white fw-bold"><i class="bi bi-airplane-fill text-info"></i> Horizon Travel</h5>
+                    <p>Vacanțe bine alese, experiențe care rămân.<br>Pornim împreună spre următoarea destinație.</p>
+                </div>
+                <div class="col-lg-2 col-6">
+                    <h6 class="text-white fw-bold">EXPLOREAZĂ</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="destinatii.html" class="link-light text-decoration-none">Destinații</a></li>
+                        <li><a href="oferte.html" class="link-light text-decoration-none">Oferte speciale</a></li>
+                        <li><a href="contact.html" class="link-light text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-6">
+                    <h6 class="text-white fw-bold">CONTACT</h6>
+                    <ul class="list-unstyled">
+                        <li>+373 68 000 111</li>
+                        <li>hello@horizon.md</li>
+                        <li>str. Independenței 24, Chișinău</li>
+                    </ul>
+                </div>
+                <div class="col-lg-2">
+                    <h6 class="text-white fw-bold">URMĂREȘTE-NE</h6>
+                    <a href="#" class="link-light fs-4 me-2"><i class="bi bi-instagram"></i></a>
+                    <a href="#" class="link-light fs-4 me-2"><i class="bi bi-facebook"></i></a>
+                    <a href="#" class="link-light fs-4"><i class="bi bi-tiktok"></i></a>
+                </div>
+            </div>
+            <hr class="border-secondary">
+            <small>© 2025 Horizon Travel. Toate drepturile rezervate.</small>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
+
 </html>
